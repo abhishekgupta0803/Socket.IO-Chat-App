@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "init": "^0.1.2",
+    "socket.io": "^4.8.3"
+  }
+}
